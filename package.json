@@ -1,0 +1,21 @@
+{
+  "name": "sv-engine-lite-pascal-acceptance",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.23.5"
+  },
+  "dependencies": {
+    "@pascal-app/cli": "1.1.6",
+    "@pascal-app/core": "1.1.6",
+    "@pascal-app/ifc-converter": "1.1.6",
+    "@pascal-app/mcp": "1.1.6",
+    "@pascal-app/geometry-script": "1.1.6",
+    "@modelcontextprotocol/client": "2.4.0",
+    "web-ifc": "0.0.78"
+  },
+  "scripts": {
+    "smoke": "node smoke.mjs"
+  }
+}
