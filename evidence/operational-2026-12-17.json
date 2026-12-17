@@ -1,0 +1,1082 @@
+{
+  "run": 50030959684,
+  "job": 154228274094,
+  "commit": "e1a15dea2eb78b13791679022b9246e933ab1f62",
+  "scope": "Synthetic only, metadata transport not native editing; portable copy only on runner",
+  "report": {
+    "scope": "synthetic IFC4, metadata proposal transport through Pascal, not native visual geometry editing; source IFC authority",
+    "rows": [
+      {
+        "mark": "F-01",
+        "operation": "extrusion_depth",
+        "status": "PASS",
+        "node_type": "imported-mesh",
+        "volume": 1.7999999999999998,
+        "expected": 1.8,
+        "unaffected_count": 13,
+        "source_unchanged": true,
+        "result_sha256": "176006b5be9797b49da1593f2cfe740ef2836ce0cdd28d3d7891b1dbf9c248d4",
+        "output": "evidence/initial-0.ifc"
+      },
+      {
+        "mark": "C-01",
+        "operation": "extrusion_depth",
+        "status": "PASS",
+        "node_type": "column",
+        "volume": 0.7680000000000007,
+        "expected": 0.768,
+        "unaffected_count": 13,
+        "source_unchanged": true,
+        "result_sha256": "f3927e8b3b3d694c7fbec11981de423cb184eb9f24acc39f9ebf6940964091d7",
+        "output": "evidence/initial-1.ifc"
+      },
+      {
+        "mark": "P-01",
+        "operation": "extrusion_depth",
+        "status": "PASS",
+        "node_type": "column",
+        "volume": 1.1159999999999963,
+        "expected": 1.116,
+        "unaffected_count": 13,
+        "source_unchanged": true,
+        "result_sha256": "4608cd5e91b100c2dcd44bf34f865d2f545fa6a5e246591156bb6195cb259363",
+        "output": "evidence/initial-2.ifc"
+      },
+      {
+        "mark": "W-01",
+        "operation": "extrusion_depth",
+        "status": "PASS",
+        "node_type": "wall",
+        "volume": 2.800000000000001,
+        "expected": 2.8,
+        "unaffected_count": 13,
+        "source_unchanged": true,
+        "result_sha256": "57f9cee407c0447be9fffa2ada497f44e32fac75df51744b2a242dba2976446c",
+        "output": "evidence/initial-3.ifc"
+      },
+      {
+        "mark": "B-01",
+        "operation": "extrusion_depth",
+        "status": "PASS",
+        "node_type": "block",
+        "volume": 1.0500000000000105,
+        "expected": 1.05,
+        "unaffected_count": 13,
+        "source_unchanged": true,
+        "result_sha256": "bb3f725ee0d9a2edbae415aa2ea8e5cf089adb5460e41a285e10d84d43cdc0e5",
+        "output": "evidence/initial-4.ifc"
+      },
+      {
+        "mark": "S-01",
+        "operation": "extrusion_depth",
+        "status": "PASS",
+        "node_type": "slab",
+        "volume": 2.7499999999999996,
+        "expected": 2.75,
+        "unaffected_count": 13,
+        "source_unchanged": true,
+        "result_sha256": "6ac470bc1cf934c67d1078ae63826635ebe7f7d959b4a5f67186a844b0c11a17",
+        "output": "evidence/initial-5.ifc"
+      },
+      {
+        "mark": "S-02",
+        "operation": "extrusion_depth",
+        "status": "PASS",
+        "node_type": "slab",
+        "volume": 2.6249999999999813,
+        "expected": 2.625,
+        "unaffected_count": 13,
+        "source_unchanged": true,
+        "result_sha256": "efffa5b16d1534731e97e83a55cfd59652e71b38b019ea32d0732e422051c6a4",
+        "output": "evidence/initial-6.ifc"
+      },
+      {
+        "mark": "S-03",
+        "operation": "extrusion_depth",
+        "status": "PASS",
+        "node_type": "slab",
+        "volume": 2.874999999999982,
+        "expected": 2.875,
+        "unaffected_count": 13,
+        "source_unchanged": true,
+        "result_sha256": "45413ec0154bd83948f381c4bf3b5f1bfd6348e264ab85ef553b6fac38a30d5a",
+        "output": "evidence/initial-7.ifc"
+      },
+      {
+        "mark": "S-04",
+        "operation": "extrusion_depth",
+        "status": "PASS",
+        "node_type": "slab",
+        "volume": 1.9999999999999998,
+        "expected": 2,
+        "unaffected_count": 13,
+        "source_unchanged": true,
+        "result_sha256": "167e5cb1b8654d24ae27ff767ad1a25d912b6b05dce1b8783acb177e4acf53b8",
+        "output": "evidence/initial-8.ifc"
+      },
+      {
+        "mark": "W-01-O1",
+        "operation": "extrusion_depth",
+        "status": "BLOCKED",
+        "reason": "BLOCKED_NO_UNIQUE_PASCAL_NODE",
+        "matches": 0
+      },
+      {
+        "mark": "C-01",
+        "operation": "local_z",
+        "status": "PASS",
+        "node_type": "column",
+        "volume": 0.7200000000000012,
+        "expected": 0.72,
+        "unaffected_count": 13,
+        "source_unchanged": true,
+        "result_sha256": "74d2353938b22e8e7a865cdf8d2639d9b4d183c0ce775b89dbb241ad3c9e1a5d",
+        "output": "evidence/initial-10.ifc"
+      },
+      {
+        "mark": "C-01",
+        "operation": "extrusion_depth",
+        "status": "PASS",
+        "node_type": "column",
+        "volume": 0.7919999999999998,
+        "expected": 0.792,
+        "unaffected_count": 13,
+        "source_unchanged": true,
+        "result_sha256": "4b2c0bbe9b02cd1dcffd30b4ed43f4d7f492d368c69780605df57f13e9149ce1",
+        "output": "evidence/repeat-0.ifc"
+      }
+    ]
+  },
+  "pythonAudit": {
+    "dependencies": [
+      {
+        "name": "aiohappyeyeballs",
+        "version": "2.7.1",
+        "vulns": []
+      },
+      {
+        "name": "aiohttp",
+        "version": "3.14.5",
+        "vulns": []
+      },
+      {
+        "name": "aiosignal",
+        "version": "1.4.0",
+        "vulns": []
+      },
+      {
+        "name": "attrs",
+        "version": "26.1.0",
+        "vulns": []
+      },
+      {
+        "name": "cadquery",
+        "version": "2.8.0",
+        "vulns": []
+      },
+      {
+        "name": "cadquery-ocp",
+        "version": "7.9.3.1.1",
+        "vulns": []
+      },
+      {
+        "name": "cadquery-ocp-proxy",
+        "version": "7.9.3.1.1",
+        "vulns": []
+      },
+      {
+        "name": "casadi",
+        "version": "3.8.2",
+        "vulns": []
+      },
+      {
+        "name": "contourpy",
+        "version": "1.4.0",
+        "vulns": []
+      },
+      {
+        "name": "cycler",
+        "version": "0.12.1",
+        "vulns": []
+      },
+      {
+        "name": "ezdxf",
+        "version": "1.4.5",
+        "vulns": []
+      },
+      {
+        "name": "fonttools",
+        "version": "4.69.1",
+        "vulns": []
+      },
+      {
+        "name": "frozenlist",
+        "version": "1.8.0",
+        "vulns": []
+      },
+      {
+        "name": "idna",
+        "version": "3.22",
+        "vulns": []
+      },
+      {
+        "name": "ifcopenshell",
+        "version": "0.9.0.post1",
+        "vulns": []
+      },
+      {
+        "name": "isodate",
+        "version": "0.7.2",
+        "vulns": []
+      },
+      {
+        "name": "kiwisolver",
+        "version": "1.5.1",
+        "vulns": []
+      },
+      {
+        "name": "lark",
+        "version": "1.3.1",
+        "vulns": []
+      },
+      {
+        "name": "llvmlite",
+        "version": "0.50.0",
+        "vulns": []
+      },
+      {
+        "name": "matplotlib",
+        "version": "3.11.2",
+        "vulns": []
+      },
+      {
+        "name": "more-itertools",
+        "version": "11.2.1",
+        "vulns": []
+      },
+      {
+        "name": "msgpack",
+        "version": "1.2.4",
+        "vulns": []
+      },
+      {
+        "name": "multidict",
+        "version": "7.3.0",
+        "vulns": []
+      },
+      {
+        "name": "multimethod",
+        "version": "1.12",
+        "vulns": []
+      },
+      {
+        "name": "nlopt",
+        "version": "2.11.0",
+        "vulns": []
+      },
+      {
+        "name": "numba",
+        "version": "0.68.1",
+        "vulns": []
+      },
+      {
+        "name": "numpy",
+        "version": "2.5.5",
+        "vulns": []
+      },
+      {
+        "name": "packaging",
+        "version": "26.4",
+        "vulns": []
+      },
+      {
+        "name": "pillow",
+        "version": "13.0.0",
+        "vulns": []
+      },
+      {
+        "name": "propcache",
+        "version": "0.5.4",
+        "vulns": []
+      },
+      {
+        "name": "pyparsing",
+        "version": "3.3.4",
+        "vulns": []
+      },
+      {
+        "name": "python-dateutil",
+        "version": "4.0.0",
+        "vulns": []
+      },
+      {
+        "name": "pyyaml",
+        "version": "6.0.5",
+        "vulns": []
+      },
+      {
+        "name": "runtype",
+        "version": "0.5.3",
+        "vulns": []
+      },
+      {
+        "name": "scipy",
+        "version": "1.18.1",
+        "vulns": []
+      },
+      {
+        "name": "shapely",
+        "version": "2.2.0",
+        "vulns": []
+      },
+      {
+        "name": "trame",
+        "version": "4.0.0",
+        "vulns": []
+      },
+      {
+        "name": "trame-client",
+        "version": "4.1.5",
+        "vulns": []
+      },
+      {
+        "name": "trame-common",
+        "version": "1.3.2",
+        "vulns": []
+      },
+      {
+        "name": "trame-components",
+        "version": "2.5.0",
+        "vulns": []
+      },
+      {
+        "name": "trame-server",
+        "version": "4.2.0",
+        "vulns": []
+      },
+      {
+        "name": "trame-vtk",
+        "version": "2.11.17",
+        "vulns": []
+      },
+      {
+        "name": "trame-vuetify",
+        "version": "3.3.0",
+        "vulns": []
+      },
+      {
+        "name": "typing-extensions",
+        "version": "4.16.0",
+        "vulns": []
+      },
+      {
+        "name": "tzdata",
+        "version": "2026.6",
+        "vulns": []
+      },
+      {
+        "name": "vtk",
+        "version": "9.6.2",
+        "vulns": []
+      },
+      {
+        "name": "wslink",
+        "version": "2.7.0",
+        "vulns": []
+      },
+      {
+        "name": "yarl",
+        "version": "1.25.1",
+        "vulns": []
+      }
+    ],
+    "fixes": []
+  },
+  "npmAudit": {
+    "auditReportVersion": 2,
+    "vulnerabilities": {},
+    "metadata": {
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "dependencies": {
+        "prod": 71,
+        "dev": 0,
+        "optional": 0,
+        "peer": 60,
+        "peerOptional": 0,
+        "total": 130
+      }
+    }
+  },
+  "portableEvidence": [
+    "399\t/tmp/tmp.OomvOuQmDh",
+    "PORTABLE_COPY_PASS_NO_INSTALL_ON_RUNNER",
+    "No known vulnerabilities found",
+    "3c5a2f396f300ad0a0f4e8228a70a58620d50e67b7dd367a2f42007520402756  package-lock.json",
+    "6e192ae7e8b1b0b87a39a252e7065e302a1ec54ff912032fe56f9c6335f576e7  evidence/python-freeze-2026-12-17.txt",
+    "No broken requirements found."
+  ],
+  "npmLicenses": [
+    [
+      "",
+      "1.0.0",
+      null
+    ],
+    [
+      "node_modules/@babel/runtime",
+      "7.29.20",
+      "MIT"
+    ],
+    [
+      "node_modules/@dimforge/rapier3d-compat",
+      "0.12.0",
+      "Apache-2.0"
+    ],
+    [
+      "node_modules/@hono/node-server",
+      "2.1.13",
+      "MIT"
+    ],
+    [
+      "node_modules/@jest/schemas",
+      "29.6.3",
+      "MIT"
+    ],
+    [
+      "node_modules/@jest/types",
+      "29.6.3",
+      "MIT"
+    ],
+    [
+      "node_modules/@lingui/babel-plugin-lingui-macro",
+      "6.12.0",
+      "MIT"
+    ],
+    [
+      "node_modules/@lingui/conf",
+      "6.12.0",
+      "MIT"
+    ],
+    [
+      "node_modules/@lingui/core",
+      "6.12.0",
+      "MIT"
+    ],
+    [
+      "node_modules/@lingui/message-utils",
+      "6.12.0",
+      "MIT"
+    ],
+    [
+      "node_modules/@mediapipe/tasks-vision",
+      "0.10.17",
+      "Apache-2.0"
+    ],
+    [
+      "node_modules/@messageformat/date-skeleton",
+      "1.1.0",
+      "MIT"
+    ],
+    [
+      "node_modules/@messageformat/parser",
+      "5.2.0",
+      "MIT"
+    ],
+    [
+      "node_modules/@modelcontextprotocol/client",
+      "2.4.0",
+      "Apache-2.0"
+    ],
+    [
+      "node_modules/@modelcontextprotocol/core",
+      "2.4.0",
+      "Apache-2.0"
+    ],
+    [
+      "node_modules/@modelcontextprotocol/node",
+      "2.1.2",
+      "Apache-2.0"
+    ],
+    [
+      "node_modules/@modelcontextprotocol/node/node_modules/hono",
+      "4.13.27",
+      "MIT"
+    ],
+    [
+      "node_modules/@modelcontextprotocol/server",
+      "2.5.0",
+      "Apache-2.0"
+    ],
+    [
+      "node_modules/@modelcontextprotocol/server/node_modules/@modelcontextprotocol/core",
+      "2.5.0",
+      "Apache-2.0"
+    ],
+    [
+      "node_modules/@monogrid/gainmap-js",
+      "3.7.5",
+      "MIT"
+    ],
+    [
+      "node_modules/@noble/hashes",
+      "2.5.0",
+      "MIT"
+    ],
+    [
+      "node_modules/@opentelemetry/api",
+      "1.9.1",
+      "Apache-2.0"
+    ],
+    [
+      "node_modules/@pascal-app/cli",
+      "1.1.6",
+      "MIT"
+    ],
+    [
+      "node_modules/@pascal-app/core",
+      "1.1.6",
+      "MIT"
+    ],
+    [
+      "node_modules/@pascal-app/geometry-script",
+      "1.1.6",
+      "MIT"
+    ],
+    [
+      "node_modules/@pascal-app/ifc-converter",
+      "1.1.6",
+      "MIT"
+    ],
+    [
+      "node_modules/@pascal-app/lingo",
+      "0.5.0",
+      "MIT"
+    ],
+    [
+      "node_modules/@pascal-app/mcp",
+      "1.1.6",
+      "MIT"
+    ],
+    [
+      "node_modules/@react-three/drei",
+      "10.7.9",
+      "MIT"
+    ],
+    [
+      "node_modules/@react-three/drei/node_modules/three-mesh-bvh",
+      "0.8.3",
+      "MIT"
+    ],
+    [
+      "node_modules/@react-three/fiber",
+      "9.8.2",
+      "MIT"
+    ],
+    [
+      "node_modules/@sinclair/typebox",
+      "0.27.12",
+      "MIT"
+    ],
+    [
+      "node_modules/@tweenjs/tween.js",
+      "23.1.3",
+      "MIT"
+    ],
+    [
+      "node_modules/@types/draco3d",
+      "1.4.10",
+      "MIT"
+    ],
+    [
+      "node_modules/@types/istanbul-lib-coverage",
+      "2.0.6",
+      "MIT"
+    ],
+    [
+      "node_modules/@types/istanbul-lib-report",
+      "3.0.3",
+      "MIT"
+    ],
+    [
+      "node_modules/@types/istanbul-reports",
+      "3.0.4",
+      "MIT"
+    ],
+    [
+      "node_modules/@types/node",
+      "26.6.12",
+      "MIT"
+    ],
+    [
+      "node_modules/@types/offscreencanvas",
+      "2019.7.3",
+      "MIT"
+    ],
+    [
+      "node_modules/@types/react",
+      "19.3.4",
+      "MIT"
+    ],
+    [
+      "node_modules/@types/react-reconciler",
+      "0.28.9",
+      "MIT"
+    ],
+    [
+      "node_modules/@types/stats.js",
+      "0.17.4",
+      "MIT"
+    ],
+    [
+      "node_modules/@types/three",
+      "0.187.0",
+      "MIT"
+    ],
+    [
+      "node_modules/@types/webxr",
+      "0.5.24",
+      "MIT"
+    ],
+    [
+      "node_modules/@types/yargs",
+      "17.0.35",
+      "MIT"
+    ],
+    [
+      "node_modules/@types/yargs-parser",
+      "21.0.3",
+      "MIT"
+    ],
+    [
+      "node_modules/@use-gesture/core",
+      "10.3.1",
+      "MIT"
+    ],
+    [
+      "node_modules/@use-gesture/react",
+      "10.3.1",
+      "MIT"
+    ],
+    [
+      "node_modules/ansi-styles",
+      "4.3.0",
+      "MIT"
+    ],
+    [
+      "node_modules/base64-js",
+      "1.5.1",
+      "MIT"
+    ],
+    [
+      "node_modules/bidi-js",
+      "1.1.0",
+      "MIT"
+    ],
+    [
+      "node_modules/buffer",
+      "6.0.3",
+      "MIT"
+    ],
+    [
+      "node_modules/camelcase",
+      "6.3.0",
+      "MIT"
+    ],
+    [
+      "node_modules/camera-controls",
+      "3.1.2",
+      "MIT"
+    ],
+    [
+      "node_modules/chalk",
+      "4.1.2",
+      "MIT"
+    ],
+    [
+      "node_modules/color-convert",
+      "2.0.1",
+      "MIT"
+    ],
+    [
+      "node_modules/color-name",
+      "1.1.4",
+      "MIT"
+    ],
+    [
+      "node_modules/cross-env",
+      "7.0.3",
+      "MIT"
+    ],
+    [
+      "node_modules/cross-spawn",
+      "7.1.2",
+      "MIT"
+    ],
+    [
+      "node_modules/csstype",
+      "3.2.4",
+      "MIT"
+    ],
+    [
+      "node_modules/dedent",
+      "1.7.2",
+      "MIT"
+    ],
+    [
+      "node_modules/detect-gpu",
+      "5.0.70",
+      "MIT"
+    ],
+    [
+      "node_modules/draco3d",
+      "1.5.9",
+      "Apache-2.0"
+    ],
+    [
+      "node_modules/eventsource",
+      "3.0.7",
+      "MIT"
+    ],
+    [
+      "node_modules/eventsource-parser",
+      "3.1.1",
+      "MIT"
+    ],
+    [
+      "node_modules/fflate",
+      "0.8.4",
+      "MIT"
+    ],
+    [
+      "node_modules/glsl-noise",
+      "0.0.0",
+      "MIT"
+    ],
+    [
+      "node_modules/has-flag",
+      "4.0.0",
+      "MIT"
+    ],
+    [
+      "node_modules/hls.js",
+      "1.7.5",
+      "Apache-2.0"
+    ],
+    [
+      "node_modules/hono",
+      "5.0.3",
+      "MIT"
+    ],
+    [
+      "node_modules/idb-keyval",
+      "6.3.0",
+      "Apache-2.0"
+    ],
+    [
+      "node_modules/ieee754",
+      "1.2.1",
+      "BSD-3-Clause"
+    ],
+    [
+      "node_modules/immediate",
+      "3.0.6",
+      "MIT"
+    ],
+    [
+      "node_modules/is-promise",
+      "2.2.2",
+      "MIT"
+    ],
+    [
+      "node_modules/isexe",
+      "2.0.0",
+      "ISC"
+    ],
+    [
+      "node_modules/its-fine",
+      "2.1.1",
+      "MIT"
+    ],
+    [
+      "node_modules/jest-get-type",
+      "29.6.3",
+      "MIT"
+    ],
+    [
+      "node_modules/jest-validate",
+      "29.7.0",
+      "MIT"
+    ],
+    [
+      "node_modules/jiti",
+      "2.7.0",
+      "MIT"
+    ],
+    [
+      "node_modules/jose",
+      "6.3.1",
+      "MIT"
+    ],
+    [
+      "node_modules/leven",
+      "3.1.0",
+      "MIT"
+    ],
+    [
+      "node_modules/lie",
+      "3.3.0",
+      "MIT"
+    ],
+    [
+      "node_modules/lilconfig",
+      "3.1.5",
+      "MIT"
+    ],
+    [
+      "node_modules/maath",
+      "0.10.8",
+      "MIT"
+    ],
+    [
+      "node_modules/meshline",
+      "3.3.1",
+      "MIT"
+    ],
+    [
+      "node_modules/meshoptimizer",
+      "1.1.1",
+      "MIT"
+    ],
+    [
+      "node_modules/mitt",
+      "3.0.1",
+      "MIT"
+    ],
+    [
+      "node_modules/moo",
+      "0.5.3",
+      "BSD-3-Clause"
+    ],
+    [
+      "node_modules/nanoid",
+      "6.0.2",
+      "MIT"
+    ],
+    [
+      "node_modules/normalize-path",
+      "3.0.0",
+      "MIT"
+    ],
+    [
+      "node_modules/path-key",
+      "3.1.1",
+      "MIT"
+    ],
+    [
+      "node_modules/pkce-challenge",
+      "5.0.2",
+      "MIT"
+    ],
+    [
+      "node_modules/polygon-clipping",
+      "0.15.7",
+      "MIT"
+    ],
+    [
+      "node_modules/potpack",
+      "1.0.2",
+      "ISC"
+    ],
+    [
+      "node_modules/pretty-format",
+      "29.7.0",
+      "MIT"
+    ],
+    [
+      "node_modules/pretty-format/node_modules/ansi-styles",
+      "5.2.0",
+      "MIT"
+    ],
+    [
+      "node_modules/promise-worker-transferable",
+      "1.0.4",
+      "Apache-2.0"
+    ],
+    [
+      "node_modules/react",
+      "19.3.1",
+      "MIT"
+    ],
+    [
+      "node_modules/react-is",
+      "18.3.1",
+      "MIT"
+    ],
+    [
+      "node_modules/react-use-measure",
+      "2.1.7",
+      "MIT"
+    ],
+    [
+      "node_modules/require-from-string",
+      "2.0.2",
+      "MIT"
+    ],
+    [
+      "node_modules/robust-predicates",
+      "3.0.3",
+      "Unlicense"
+    ],
+    [
+      "node_modules/scheduler",
+      "0.28.0",
+      "MIT"
+    ],
+    [
+      "node_modules/shebang-command",
+      "2.0.0",
+      "MIT"
+    ],
+    [
+      "node_modules/shebang-regex",
+      "3.0.0",
+      "MIT"
+    ],
+    [
+      "node_modules/splaytree",
+      "3.2.4",
+      "MIT"
+    ],
+    [
+      "node_modules/stats-gl",
+      "2.4.2",
+      "MIT"
+    ],
+    [
+      "node_modules/stats-gl/node_modules/three",
+      "0.170.0",
+      "MIT"
+    ],
+    [
+      "node_modules/stats.js",
+      "0.17.0",
+      "MIT"
+    ],
+    [
+      "node_modules/supports-color",
+      "7.2.0",
+      "MIT"
+    ],
+    [
+      "node_modules/suspend-react",
+      "0.1.3",
+      "MIT"
+    ],
+    [
+      "node_modules/three",
+      "0.187.0",
+      "MIT"
+    ],
+    [
+      "node_modules/three-bvh-csg",
+      "0.0.18",
+      "MIT"
+    ],
+    [
+      "node_modules/three-mesh-bvh",
+      "0.10.1",
+      "MIT"
+    ],
+    [
+      "node_modules/three-stdlib",
+      "2.36.1",
+      "MIT"
+    ],
+    [
+      "node_modules/three-stdlib/node_modules/fflate",
+      "0.6.11",
+      "MIT"
+    ],
+    [
+      "node_modules/troika-three-text",
+      "0.52.5",
+      "MIT"
+    ],
+    [
+      "node_modules/troika-three-utils",
+      "0.52.5",
+      "MIT"
+    ],
+    [
+      "node_modules/troika-worker-utils",
+      "0.52.0",
+      "MIT"
+    ],
+    [
+      "node_modules/tunnel-rat",
+      "0.1.2",
+      "MIT"
+    ],
+    [
+      "node_modules/tunnel-rat/node_modules/zustand",
+      "4.5.7",
+      "MIT"
+    ],
+    [
+      "node_modules/undici-types",
+      "8.9.0",
+      "MIT"
+    ],
+    [
+      "node_modules/use-sync-external-store",
+      "1.7.0",
+      "MIT"
+    ],
+    [
+      "node_modules/utility-types",
+      "3.11.0",
+      "MIT"
+    ],
+    [
+      "node_modules/web-ifc",
+      "0.0.78",
+      "MPL-2.0"
+    ],
+    [
+      "node_modules/webgl-constants",
+      "1.1.1",
+      null
+    ],
+    [
+      "node_modules/webgl-sdf-generator",
+      "1.1.1",
+      "MIT"
+    ],
+    [
+      "node_modules/which",
+      "2.0.2",
+      "ISC"
+    ],
+    [
+      "node_modules/zod",
+      "4.6.7",
+      "MIT"
+    ],
+    [
+      "node_modules/zundo",
+      "2.3.0",
+      "MIT"
+    ],
+    [
+      "node_modules/zustand",
+      "5.1.0",
+      "MIT"
+    ]
+  ]
+}
