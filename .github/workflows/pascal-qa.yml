@@ -1,0 +1,43 @@
+name: SV ENGINE LITE - isolated Pascal smoke
+on:
+  push:
+    paths:
+      - '.github/workflows/pascal-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: sv-engine-pascal-qa
+  cancel-in-progress: true
+jobs:
+  smoke:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout synthetic-only repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Use pinned Node runtime
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.23.5'
+      - name: Pascal smoke, dependency audit
+        run: bash run_pascal.sh
+      - name: Print test evidence (no artifact storage)
+        if: always()
+        run: |
+          for f in evidence/pascal-smoke.json evidence/npm-audit.json; do
+            if test -f "$f"; then cat "$f"; fi
+          done
+          if test -f package-lock.json; then sha256sum package-lock.json; fi
+          for f in evidence/pascal_no_edit.ifc evidence/pascal_edited.ifc; do
+            if test -f "$f"; then
+              sha256sum "$f"
+              echo "BEGIN_SYNTHETIC_IFC_BASE64 $f"
+              gzip -n -9 -c "$f" | base64 -w 76
+              echo "END_SYNTHETIC_IFC_BASE64 $f"
+            fi
+          done
+          echo 'No engineering release status is assigned by this job.'
