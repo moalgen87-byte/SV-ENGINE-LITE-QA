@@ -15,4 +15,4 @@ npm ci --ignore-scripts --no-audit
 npm ls --all --json > evidence/npm-tree.json
 node_modules/.bin/pascal --version > evidence/pascal-cli-version.txt
 node_modules/.bin/pascal-mcp --help > evidence/pascal-mcp-help.txt
-node smoke.mjs
+node --import ./pascal-esm-compat.mjs smoke.mjs
