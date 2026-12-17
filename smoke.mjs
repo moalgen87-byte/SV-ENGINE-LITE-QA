@@ -35,6 +35,7 @@ try {
   await write('mcp-tools.json',tools); await write('mcp-scene.json',inspect);
   report.stages.mcp={status:'EXECUTED',tool_count:tools.tools.length};
   const original=structuredClone(bridge.getNodes());
+  await write('scene-before-edit.json',original);
   const roundtrip=buildIfcExport({nodes:original,meshes:beamMeshes(original),collections:scene.collections,projectName:'SV synthetic no edit'});
   await fs.writeFile(path.join(out,'pascal_no_edit.ifc'),roundtrip.ifc); await write('export-no-edit.json',roundtrip.summary);
   report.stages.export_no_edit={status:'EXECUTED',summary:roundtrip.summary};
