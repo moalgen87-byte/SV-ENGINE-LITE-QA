@@ -8,6 +8,7 @@ import { buildIfcExport } from '@pascal-app/ifc-converter/export';
 import { SlabNode } from '@pascal-app/core/schema';
 import { SceneBridge, createPascalMcpServer } from '@pascal-app/mcp';
 import { Client, InMemoryTransport } from '@modelcontextprotocol/client';
+import {beamMeshes} from './beam-mesh-adapter.mjs';
 const require=createRequire(import.meta.url);
 const fixture=path.resolve('control_IFC4.ifc');
 const out=path.resolve('evidence'); await fs.mkdir(out,{recursive:true});
@@ -34,7 +35,7 @@ try {
   await write('mcp-tools.json',tools); await write('mcp-scene.json',inspect);
   report.stages.mcp={status:'EXECUTED',tool_count:tools.tools.length};
   const original=structuredClone(bridge.getNodes());
-  const roundtrip=buildIfcExport({nodes:original,collections:scene.collections,projectName:'SV synthetic no edit'});
+  const roundtrip=buildIfcExport({nodes:original,meshes:beamMeshes(original),collections:scene.collections,projectName:'SV synthetic no edit'});
   await fs.writeFile(path.join(out,'pascal_no_edit.ifc'),roundtrip.ifc); await write('export-no-edit.json',roundtrip.summary);
   report.stages.export_no_edit={status:'EXECUTED',summary:roundtrip.summary};
   const gid='3aDa3j6qf43h$lTKIVNdHr';
@@ -49,7 +50,7 @@ try {
   const changed=Object.keys({...original,...updated}).filter(id=>JSON.stringify(original[id])!==JSON.stringify(updated[id]));
   assert.ok(changed.includes(target.id),'Pascal edit did not change target');
   await write('scene-edited.json',updated);await write('changed-ids.json',changed);
-  const result=buildIfcExport({nodes:updated,collections:scene.collections,projectName:'SV synthetic edited'});
+  const result=buildIfcExport({nodes:updated,meshes:beamMeshes(updated),collections:scene.collections,projectName:'SV synthetic edited'});
   await fs.writeFile(path.join(out,'pascal_edited.ifc'),result.ifc);await write('export-edited.json',result.summary);
   report.stages.edit={status:'EXECUTED',target_id:target.id,source_global_id:gid,changed_ids:changed,expected_volume_m3:2.75,summary:result.summary};
   const skips=[...roundtrip.summary.skipped,...result.summary.skipped];
