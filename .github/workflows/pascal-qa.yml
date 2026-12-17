@@ -38,6 +38,12 @@ jobs:
           python audit_pascal_roundtrip.py control_IFC4.ifc evidence/pascal_no_edit.ifc --out evidence/compare-no-edit.json || status=1
           python audit_pascal_roundtrip.py control_IFC4.ifc evidence/pascal_edited.ifc --edit-s01 --out evidence/compare-edit.json || status=1
           exit "$status"
+      - name: Safe Pascal parameter patch and independent IFC acceptance
+        if: always() && hashFiles('evidence/scene-before-edit.json') != '' && hashFiles('evidence/scene-edited.json') != ''
+        run: |
+          python patch_from_pascal.py control_IFC4.ifc evidence/scene-before-edit.json evidence/scene-edited.json evidence/patch_edited.ifc
+          python audit_pascal_roundtrip.py control_IFC4.ifc evidence/patch_no_edit.ifc --out evidence/patch-compare-no-edit.json
+          python audit_pascal_roundtrip.py control_IFC4.ifc evidence/patch_edited.ifc --edit-s01 --out evidence/patch-compare-edit.json
       - name: Print test evidence (no artifact storage)
         if: always()
         run: |
@@ -58,3 +64,5 @@ jobs:
 # Retry 2: scoped extensionless ESM compatibility loader.
 
 # Retry 3: beam topology and independent strict round-trip gate.
+
+# Retry 4: keep direct export failing when unsafe; test safe parameter exchange separately.
