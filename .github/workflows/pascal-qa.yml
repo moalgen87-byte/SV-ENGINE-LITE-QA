@@ -41,3 +41,5 @@ jobs:
             fi
           done
           echo 'No engineering release status is assigned by this job.'
+
+# Retry 2: scoped extensionless ESM compatibility loader.
