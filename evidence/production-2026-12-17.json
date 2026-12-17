@@ -1,0 +1,435 @@
+{
+  "run": 50027697730,
+  "job": 154217090140,
+  "status": "SUCCESS",
+  "scope": "synthetic slab only",
+  "reports": [
+    {
+      "status": "PENDING_APPROVED_PARAMETER_GATE",
+      "source_sha256": "311d1e526a9e48ddbf027a5b7190ef80189630e5a6fdb9840652de4eda5c6499",
+      "node": "v22.23.5",
+      "stages": {
+        "import": {
+          "status": "EXECUTED",
+          "node_count": 12,
+          "report": {
+            "skippedGeometry": {
+              "transforms": 0,
+              "vertices": 0,
+              "triangles": 0,
+              "primitives": 0,
+              "elements": 0
+            },
+            "replaced": {
+              "unitFactor": false,
+              "originOffset": false,
+              "levelElevations": 0,
+              "normals": 0
+            }
+          }
+        },
+        "mcp": {
+          "status": "EXECUTED",
+          "tool_count": 80
+        },
+        "edit": {
+          "status": "EXECUTED",
+          "target_id": "slab_1dpgl781iwctxh",
+          "source_global_id": "3aDa3j6qf43h$lTKIVNdHr",
+          "changed_ids": [
+            "slab_1dpgl781iwctxh"
+          ],
+          "expected_volume_m3": 2.75
+        }
+      },
+      "source_unchanged": true
+    },
+    {
+      "status": "PASS_SYNTHETIC_PARAMETER_PATCH",
+      "source_sha256": "311d1e526a9e48ddbf027a5b7190ef80189630e5a6fdb9840652de4eda5c6499",
+      "output_sha256": "6ac470bc1cf934c67d1078ae63826635ebe7f7d959b4a5f67186a844b0c11a17",
+      "node": "slab_1dpgl781iwctxh",
+      "global_id": "3aDa3j6qf43h$lTKIVNdHr",
+      "old_thickness_m": 0.20000000000000018,
+      "new_thickness_m": 0.25,
+      "old_volume_m3": 2.2000000000000135,
+      "new_volume_m3": 2.7499999999999996,
+      "baseline_total_m3": 14.99999999999995,
+      "edited_total_m3": 15.549999999999937,
+      "changed_step_entity_ids": [
+        146
+      ],
+      "negative_tests": {
+        "guid": "PASS_REJECTED",
+        "polygon": "PASS_REJECTED",
+        "extra_node": "PASS_REJECTED",
+        "no_change": "PASS_REJECTED",
+        "elevation": "PASS_REJECTED"
+      },
+      "source_unchanged": true,
+      "scope": "One approved upward thickness edit of synthetic S-01 only; not arbitrary IFC edits"
+    },
+    {
+      "status": "PASS",
+      "source": "control_IFC4.ifc",
+      "result": "patch_no_edit.ifc",
+      "source_sha256": "311d1e526a9e48ddbf027a5b7190ef80189630e5a6fdb9840652de4eda5c6499",
+      "result_sha256": "311d1e526a9e48ddbf027a5b7190ef80189630e5a6fdb9840652de4eda5c6499",
+      "edit_s01": false,
+      "source_scale": 0.001,
+      "result_scale": 0.001,
+      "missing": [],
+      "added": [],
+      "rows": [
+        {
+          "guid": "0NwObPZ615Mh5KUMegFMlO",
+          "mark": "W-01",
+          "expected_volume_m3": 2.600000000000001,
+          "result_volume_m3": 2.600000000000001,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "0RLVyrmvH61RuvmQHkdkoL",
+          "mark": "S-03",
+          "expected_volume_m3": 2.3000000000000007,
+          "result_volume_m3": 2.3000000000000007,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "0V$NOBesr3QxXlTkS0MtJc",
+          "mark": "S-02-O1",
+          "expected_volume_m3": 0.4999999999999999,
+          "result_volume_m3": 0.4999999999999999,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "0XzDWrjif5oudPyIpdROZU",
+          "mark": "S-03-O1",
+          "expected_volume_m3": 0.4999999999999999,
+          "result_volume_m3": 0.4999999999999999,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "1EpnldOQzFVOLHarTx3Hw7",
+          "mark": "F-01",
+          "expected_volume_m3": 1.5,
+          "result_volume_m3": 1.5,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "1Tqxkt8uXBxeAQgrI5ODa$",
+          "mark": "B-01",
+          "expected_volume_m3": 0.8999999999999998,
+          "result_volume_m3": 0.8999999999999998,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "1UjlO0cDn5m87Zqca9rNx9",
+          "mark": "W-01-O1",
+          "expected_volume_m3": 0.7999999999999999,
+          "result_volume_m3": 0.7999999999999999,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "1WNGD1wVHCVBZw1mw_qlzL",
+          "mark": "C-01",
+          "expected_volume_m3": 0.72,
+          "result_volume_m3": 0.72,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "241C8tlm5Dbg32iF0LnO7x",
+          "mark": "S-02-O2",
+          "expected_volume_m3": 0.4999999999999999,
+          "result_volume_m3": 0.4999999999999999,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "2GTBKzyczF7w28WGSBrrI0",
+          "mark": "P-01",
+          "expected_volume_m3": 1.0799999999999996,
+          "result_volume_m3": 1.0799999999999996,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "3WXWDqg7b1D9rqq49gyEns",
+          "mark": "S-01-O1",
+          "expected_volume_m3": 0.4999999999999999,
+          "result_volume_m3": 0.4999999999999999,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "3aDa3j6qf43h$lTKIVNdHr",
+          "mark": "S-01",
+          "expected_volume_m3": 2.200000000000001,
+          "result_volume_m3": 2.200000000000001,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "3dGD8bBET4TxBWyxgcsEZK",
+          "mark": "S-02",
+          "expected_volume_m3": 2.1000000000000014,
+          "result_volume_m3": 2.1000000000000014,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "3fQ9Bt0GT4WPqE0h4AIc9n",
+          "mark": "S-04",
+          "expected_volume_m3": 1.6000000000000003,
+          "result_volume_m3": 1.6000000000000003,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        }
+      ],
+      "failures": [],
+      "scope": "synthetic fixture only; not a general IFC schema/property/placement certification"
+    },
+    {
+      "status": "PASS",
+      "source": "control_IFC4.ifc",
+      "result": "patch_edited.ifc",
+      "source_sha256": "311d1e526a9e48ddbf027a5b7190ef80189630e5a6fdb9840652de4eda5c6499",
+      "result_sha256": "6ac470bc1cf934c67d1078ae63826635ebe7f7d959b4a5f67186a844b0c11a17",
+      "edit_s01": true,
+      "source_scale": 0.001,
+      "result_scale": 0.001,
+      "missing": [],
+      "added": [],
+      "rows": [
+        {
+          "guid": "0NwObPZ615Mh5KUMegFMlO",
+          "mark": "W-01",
+          "expected_volume_m3": 2.600000000000001,
+          "result_volume_m3": 2.600000000000001,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "0RLVyrmvH61RuvmQHkdkoL",
+          "mark": "S-03",
+          "expected_volume_m3": 2.3000000000000007,
+          "result_volume_m3": 2.3000000000000007,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "0V$NOBesr3QxXlTkS0MtJc",
+          "mark": "S-02-O1",
+          "expected_volume_m3": 0.4999999999999999,
+          "result_volume_m3": 0.4999999999999999,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "0XzDWrjif5oudPyIpdROZU",
+          "mark": "S-03-O1",
+          "expected_volume_m3": 0.4999999999999999,
+          "result_volume_m3": 0.4999999999999999,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "1EpnldOQzFVOLHarTx3Hw7",
+          "mark": "F-01",
+          "expected_volume_m3": 1.5,
+          "result_volume_m3": 1.5,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "1Tqxkt8uXBxeAQgrI5ODa$",
+          "mark": "B-01",
+          "expected_volume_m3": 0.8999999999999998,
+          "result_volume_m3": 0.8999999999999998,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "1UjlO0cDn5m87Zqca9rNx9",
+          "mark": "W-01-O1",
+          "expected_volume_m3": 0.7999999999999999,
+          "result_volume_m3": 0.7999999999999999,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "1WNGD1wVHCVBZw1mw_qlzL",
+          "mark": "C-01",
+          "expected_volume_m3": 0.72,
+          "result_volume_m3": 0.72,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "241C8tlm5Dbg32iF0LnO7x",
+          "mark": "S-02-O2",
+          "expected_volume_m3": 0.4999999999999999,
+          "result_volume_m3": 0.4999999999999999,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "2GTBKzyczF7w28WGSBrrI0",
+          "mark": "P-01",
+          "expected_volume_m3": 1.0799999999999996,
+          "result_volume_m3": 1.0799999999999996,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "3WXWDqg7b1D9rqq49gyEns",
+          "mark": "S-01-O1",
+          "expected_volume_m3": 0.4999999999999999,
+          "result_volume_m3": 0.4999999999999999,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "3aDa3j6qf43h$lTKIVNdHr",
+          "mark": "S-01",
+          "expected_volume_m3": 2.75,
+          "result_volume_m3": 2.75,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "3dGD8bBET4TxBWyxgcsEZK",
+          "mark": "S-02",
+          "expected_volume_m3": 2.1000000000000014,
+          "result_volume_m3": 2.1000000000000014,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        },
+        {
+          "guid": "3fQ9Bt0GT4WPqE0h4AIc9n",
+          "mark": "S-04",
+          "expected_volume_m3": 1.6000000000000003,
+          "result_volume_m3": 1.6000000000000003,
+          "volume_error_m3": 0,
+          "symmetric_difference_m3": 0,
+          "bbox_error_m": 0,
+          "surface_error_m2": 0,
+          "errors": []
+        }
+      ],
+      "failures": [],
+      "scope": "synthetic fixture only; not a general IFC schema/property/placement certification"
+    },
+    {
+      "auditReportVersion": 2,
+      "vulnerabilities": {},
+      "metadata": {
+        "vulnerabilities": {
+          "info": 0,
+          "low": 0,
+          "moderate": 0,
+          "high": 0,
+          "critical": 0,
+          "total": 0
+        },
+        "dependencies": {
+          "prod": 71,
+          "dev": 0,
+          "optional": 0,
+          "peer": 60,
+          "peerOptional": 0,
+          "total": 130
+        }
+      }
+    }
+  ]
+}
